@@ -1,0 +1,27 @@
+# Ignore the entire temporary Vivado project folder
+fpga/vivado/
+
+# Ignore Vivado logs, journals, and crash files anywhere in the repo
+*.jou
+*.log
+*.str
+*.dmp
+.Xil/
+vivado*.backup.*
+
+# Ignore generated outputs inside bd/ except the .bd file itself
+fpga/bd/*/hw_handoff/
+fpga/bd/*/ip/
+fpga/bd/*/ipshared/
+fpga/bd/*/sim/
+fpga/bd/*/synth/
+fpga/bd/*/hdl/
+fpga/bd/*/*.bxml
+fpga/bd/*/*.ooc
+
+# Ignore large binary outputs (share stable bitstreams via GitHub Releases)
+*.bit
+*.bin
+*.dcp
+*.ltx
+*.wdb
